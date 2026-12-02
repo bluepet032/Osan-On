@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-02T06:57:34+09:00",
+  "generated_at": "2026-12-03T00:02:44+09:00",
   "items": [
     {
       "source_id": "gov24",
       "source_name": "정부24",
       "status": "success",
-      "started_at": "2026-11-02T06:57:34+09:00",
-      "finished_at": "2026-11-02T06:58:23+09:00",
-      "collected_count": 1275,
-      "published_count": 1275,
+      "started_at": "2026-12-03T00:02:44+09:00",
+      "finished_at": "2026-12-03T00:08:14+09:00",
+      "collected_count": 1277,
+      "published_count": 1277,
       "review_count": 0,
-      "new_count": 17,
-      "changed_count": 1257,
+      "new_count": 20,
+      "changed_count": 61,
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-02T06:57:34+09:00",
+      "last_success_at": "2026-12-03T00:02:44+09:00",
       "error": null,
-      "previous_collected_count": 1278,
+      "previous_collected_count": 1275,
       "facet_coverage": {
-        "apply": 0.922
+        "apply": 0.924
       },
       "previous_facet_coverage": {
         "apply": 0.922
@@ -28,19 +28,19 @@
       "source_id": "bokjiro",
       "source_name": "복지로",
       "status": "success",
-      "started_at": "2026-11-02T06:58:23+09:00",
-      "finished_at": "2026-11-02T07:00:34+09:00",
-      "collected_count": 87,
-      "published_count": 87,
+      "started_at": "2026-12-03T00:08:14+09:00",
+      "finished_at": "2026-12-03T00:12:35+09:00",
+      "collected_count": 89,
+      "published_count": 89,
       "review_count": 0,
-      "new_count": 0,
-      "changed_count": 32,
+      "new_count": 2,
+      "changed_count": 3,
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-02T06:57:34+09:00",
+      "last_success_at": "2026-12-03T00:02:44+09:00",
       "error": null,
       "previous_collected_count": 87,
       "facet_coverage": {
-        "apply": 0.736
+        "apply": 0.742
       },
       "previous_facet_coverage": {
         "apply": 0.736
